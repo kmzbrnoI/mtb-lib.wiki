@@ -1,4 +1,5 @@
-# MTB library wiki
+MTB library wiki
+================
 
 This wiki describes functionality of MTB.dll dynamic library and its API.
 
@@ -54,13 +55,9 @@ The library has windows, however, it is fully operable without using them.
  9.  Stop communication by calling `Stop`.
  10. Close device by calling `Close`.
 
-## API specification
+## RCS API specification
 
-API specification is available [here](api-specs).
-
-## Configuration file specification
-
-Library configuration file specification is available [here](config).
+RCS API specification is available [here](https://github.com/kmzbrnoI/rcs-api).
 
 ## Library workflow
 
@@ -69,15 +66,3 @@ Library configuration file specification is available [here](config).
  * Logging can be enabled/disabled in configuration file.
  * Library automatically saves its configuration into the location of last
    opened configuration file before exiting.
-
-## Licence
-
-This software is distributed as open source under Apache License v2.0.
-
-## Authors
-
-This library bases on MTB component for Delphi created by Petr Travnik.
-
-This library was created by:
- * Jan Horacek (jan.horacek@kmz-brno.cz) (current maintainer)
- * Michal Petrilak (engineercz@gmail.com)
